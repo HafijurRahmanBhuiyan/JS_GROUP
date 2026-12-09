@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>JS Enterprise – Challan Maker</title>
+<meta name="claude:search" content="A challan (delivery note) form for JS Enterprise. Fill company, description, quantity and other fields, then download the filled challan as a PDF identical to the original blank template. Looks like a clean business form.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css">
+</head><body><div class="wrap">
+<div class="head"><div><h1 id="ttl">JS ENTERPRISE</h1><div class="sub">A Creative Activity · Uttara, Dhaka · 01912030317</div></div><div class="tag">Challan</div></div>
+
+<div class="card"><div class="grid">
+<div><label for="hd">Heading (printed on PDF)</label><select id="hd"><option>JS ENTERPRISE</option><option>JS ESSENTIAL</option></select></div>
+<div><label for="date">Delivery Date</label><input type="date" id="date"></div>
+<div><label for="to">Challan To</label><input id="to" placeholder="Name"></div>
+<div><label for="co">Company</label><select id="co"></select><input class="other" id="coO" placeholder="Type company name"></div>
+<div><label for="ad">Address</label><input id="ad" placeholder="Address"></div>
+</div></div>
+
+<div class="card scroll"><table><thead><tr><th>#</th><th style="width:36%">DESCRIPTION</th><th>Quantity</th><th>Packaging Size</th><th>Remarks</th></tr></thead><tbody id="rows"></tbody></table></div>
+
+<div class="bar"><button id="dl">⬇ Download PDF</button><button id="dj">🖼 Download JPG</button><button id="rs" type="button">Reset</button><span id="msg"></span></div>
+</div>
+<script src="js/pdf-lib.min.js"></script>
+<script src="js/pdf.min.js"></script>
+<script src="js/template.js"></script>
+<script src="js/app.js"></script>
+</body></html>
